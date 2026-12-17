@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eyoatam Mulugeta Mekonnen — Frontend & Web Developer</title>
+<meta name="claude:search" content="Personal portfolio of Eyoatam Mulugeta Mekonnen, a frontend and web developer and Computer Science student in Ethiopia. A minimal black, white and gray editorial site with selected work, skills, approach and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Eyoatam Mulugeta Mekonnen is a frontend and web developer in Ethiopia building thoughtful websites and useful digital experiences.">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="Eyoatam Mulugeta Mekonnen — Frontend & Web Developer">
+<meta property="og:description" content="Thoughtful websites and useful digital experiences, built in Ethiopia.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--paper:#FFFFFF;--soft:#F4F4F2;--mid:#888888;--dark:#292929;--line:#E5E5E5;--serif:var(--sans);--sans:"Hanken Grotesk",system-ui,sans-serif;--ease:cubic-bezier(.22,.8,.2,1);--pad:clamp(20px,5vw,72px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{padding:0 var(--pad);max-width:1440px;margin:0 auto}
+h1,h2,h3{font-family:var(--sans);font-weight:600;margin:0;letter-spacing:-.03em;line-height:1.05}
+p{margin:0}
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:var(--soft);transition:background .4s,border-color .4s;border-bottom:1px solid var(--line)}
+header.s{background:var(--soft)}
+nav{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font:600 18px var(--sans);letter-spacing:-.02em;text-decoration:none}
+nav ul{position:relative;display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav ul a{position:relative;z-index:1;display:block;text-decoration:none;font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px;background:var(--line);transition:background .3s,color .4s}
+nav ul a:hover{background:#d9d9d6}
+nav ul a[aria-current]{background:transparent;color:#fff}nav ul .ind{position:absolute;left:0;top:0;width:0;height:0;background:var(--ink);border-radius:999px;pointer-events:none;z-index:0;transition:transform .55s var(--ease),width .55s var(--ease),height .55s var(--ease)}
+.menu{display:none;position:relative;background:var(--line);border:0;border-radius:999px;font:500 14px var(--sans);cursor:pointer;padding:8px 18px;color:var(--ink)}
+/* hero */
+.hero{min-height:88vh;min-height:88svh;display:flex;flex-direction:column;justify-content:flex-end;padding:96px 0 36px}
+.hero .intro{color:var(--mid);font-size:15px;margin-bottom:28px}
+.hero h1{font-size:clamp(2.5rem,8vw,6.2rem);line-height:.95;letter-spacing:-.045em;font-weight:600}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 i{display:block;font-style:normal;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
+.hero h1 span:nth-child(2) i{animation-delay:.12s;margin-left:clamp(0px,6vw,90px);color:var(--mid)}
+.hero h1 span:nth-child(3) i{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.hero-foot{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line);align-items:start;opacity:0;animation:fade .9s .7s forwards}
+@keyframes fade{to{opacity:1}}
+.hero-foot .lead{font:600 clamp(1.1rem,1.7vw,1.4rem)/1.25 var(--sans);letter-spacing:-.02em;max-width:26ch}
+.hero-foot p.d{color:var(--dark);max-width:44ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:11px 22px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:700;font-size:15px;transition:background .35s,color .35s,transform .35s var(--ease)}
+.btn.p{background:var(--ink);color:#fff}.btn.p:hover{background:var(--dark)}
+.btn.g{background:var(--soft);border-color:var(--line)}.btn.g:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn:active{transform:translateY(1px)}
+.avail{display:flex;align-items:center;gap:10px;margin-top:28px;font-size:14px;color:var(--dark)}
+.avail b{width:8px;height:8px;border-radius:50%;background:var(--ink);position:relative}
+.avail b::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid var(--ink);animation:ping 2.6s ease-out infinite}
+@keyframes ping{from{transform:scale(.6);opacity:.8}to{transform:scale(1.8);opacity:0}}
+.nm{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(12px,3vw,40px);align-items:end}.nm>.intro,.nm>h1{grid-column:1}.me{grid-column:2;grid-row:1/3;align-self:end;width:clamp(104px,24vw,300px);height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:18px;background:var(--soft);box-shadow:0 14px 34px rgba(17,17,17,.16),0 2px 6px rgba(17,17,17,.08);transition:transform .6s var(--ease),box-shadow .6s var(--ease);opacity:0;animation:fade .9s .45s forwards}.me:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 26px 54px rgba(17,17,17,.22),0 4px 10px rgba(17,17,17,.1)}
+/* sections */
+section{padding:clamp(52px,7vw,92px) 0}
+.head{display:grid;grid-template-columns:1fr 2fr;gap:48px;margin-bottom:clamp(24px,3.5vw,44px)}
+.head h2{font-size:clamp(1.6rem,3vw,2.4rem)}
+.head small{color:var(--mid);font-size:15px;align-self:start;padding-top:8px}
+.about{background:var(--soft)}
+.about .body{display:grid;grid-template-columns:1fr 2fr;gap:48px}
+.about .big{font:600 clamp(1.2rem,2vw,1.6rem)/1.25 var(--sans);letter-spacing:-.025em;max-width:30ch;grid-column:2}
+.about .cols{grid-column:2;display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:28px;color:var(--dark)}
+.about ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--ink)}
+.about li{padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
+/* work */
+.proj{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(22px,3vw,36px) 0;border-top:1px solid var(--line)}
+.proj:nth-of-type(even){grid-template-columns:5fr 7fr}
+.proj:nth-of-type(even) .vis{order:2}
+.vis{display:block;position:relative;border-radius:16px;aspect-ratio:1.9/1;box-shadow:0 0 0 1px var(--line),0 12px 30px rgba(17,17,17,.08);overflow:hidden;background:var(--ink);color:#fff;text-decoration:none}
+.vis .in{position:absolute;inset:0;padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;transition:transform 1.1s var(--ease)}
+.vis:hover .in{transform:scale(1.045)}.vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:transform 1.1s var(--ease)}.vis:hover img{transform:scale(1.045)}
+.vis .t{font:600 clamp(1.1rem,2vw,1.6rem)/1.1 var(--sans);letter-spacing:-.03em}
+.vis .c{font-size:13px;opacity:.6}
+.v1 .in{background:linear-gradient(transparent 0 calc(100% - 1px),#ffffff22 0) 0 0/100% 25%}
+.v1 .t em{display:block;margin-top:10px;font-size:.5em;opacity:.7;font-style:italic}
+.v2{background:var(--soft);color:var(--ink)}
+.v2 .in{background:repeating-linear-gradient(90deg,transparent 0 31px,#11111114 31px 32px)}
+.v3{background:var(--dark)}
+.v3 .in{background:radial-gradient(circle at 78% 30%,transparent 0 60px,#ffffff1c 61px 62px,transparent 63px 110px,#ffffff14 111px 112px,transparent 113px 170px,#ffffff0d 171px 172px,transparent 173px)}
+.info h3{font-size:clamp(1.2rem,1.8vw,1.5rem);margin-bottom:10px;line-height:1.1}
+.info p{color:var(--dark);max-width:42ch}
+.meta{margin:24px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 24px;font-size:15px}
+.meta dt{color:var(--mid)}.meta dd{margin:0}
+.lnk{display:inline-block;margin-top:18px;font-weight:500;font-size:14px;text-decoration:none;background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;transition:background .3s}
+.lnk:hover{background:var(--dark)}
+.soon{display:inline-block;margin-top:18px;padding:6px 14px;border-radius:999px;background:var(--soft);color:var(--mid);font-size:13px}
+.note{color:var(--mid);font-size:14px;margin-top:20px}
+/* skills */
+.skills{background:var(--soft);color:var(--ink)}
+.skills .head small{color:var(--mid)}
+.skills dl{margin:0}
+.row{display:grid;grid-template-columns:1fr 2fr 1fr;gap:24px;padding:16px 0;border-top:1px solid #d9d9d6;align-items:baseline;transition:padding-left .5s var(--ease)}
+.row:hover{padding-left:14px}
+.row:last-child{border-bottom:1px solid #d9d9d6}
+.row dt{font:600 clamp(1.15rem,1.8vw,1.45rem)/1.1 var(--sans);letter-spacing:-.03em}
+.row dd{margin:0;color:var(--dark);max-width:46ch}
+.row dd.k{color:var(--mid);font-size:14px;text-align:right}
+/* approach */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.steps li{border-top:1px solid var(--ink);padding-top:20px}
+.steps .n{font:400 15px var(--sans);color:var(--mid);display:block;margin-bottom:24px}
+.steps h3{font-size:clamp(1.1rem,1.5vw,1.3rem);margin-bottom:8px}
+.steps p{color:var(--dark);font-size:15px;max-width:30ch}
+/* contact */
+.contact{background:var(--soft);padding-bottom:clamp(44px,6vw,72px)}
+.contact h2{font-size:clamp(2.1rem,5.5vw,4.2rem);line-height:1;letter-spacing:-.045em;max-width:14ch}
+.contact .sub{margin-top:18px;max-width:40ch;color:var(--dark);font-size:17px}
+.mail{display:inline-block;margin-top:26px;font:500 clamp(1rem,2vw,1.15rem)/1.2 var(--sans);text-decoration:none;background:var(--ink);color:#fff;padding:14px 26px;border-radius:999px;word-break:break-word;transition:background .3s}
+.mail:hover{background:var(--dark)}
+.soc{margin-top:24px;color:var(--mid);font-size:15px}
+.socs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ib{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:14px;transition:background .3s,transform .35s var(--ease)}.ib:hover{background:var(--dark);transform:translateY(-2px)}.ib svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}@media(max-width:520px){.ib{flex:1 1 calc(50% - 10px);justify-content:center}}
+footer{padding:28px 0 32px;font-size:14px;color:var(--mid)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+/* reveal */
+.js .r{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .r.on{opacity:1;transform:none}
+@media(max-width:900px){
+ .menu{display:block;z-index:60}
+ nav ul{position:fixed;top:calc(68px + env(safe-area-inset-top,0px));right:var(--pad);width:min(220px,calc(100vw - 40px));background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 32px rgba(17,17,17,.08);flex-direction:column;align-items:stretch;gap:4px;padding:8px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s,transform .3s var(--ease),visibility .3s}
+ nav ul.open{opacity:1;visibility:visible;transform:none}
+ nav ul a{font:500 15px/1.2 var(--sans);padding:12px 16px;background:transparent}nav ul a:hover{background:var(--soft)}nav ul a[aria-current]:hover{background:transparent}
+ .hero-foot,.head,.about .body,.about .cols,.proj,.proj:nth-of-type(even){grid-template-columns:1fr;gap:28px}
+ .about .big,.about .cols{grid-column:1}
+ .proj:nth-of-type(even) .vis{order:0}
+ .row{grid-template-columns:1fr;gap:8px}.row dd.k{text-align:left}
+ .steps{grid-template-columns:1fr 1fr}
+ .hero-foot{margin-top:44px}
+}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.steps .n{margin-bottom:20px}.btn{flex:1;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}.hero h1 i{transform:none}.js .r{opacity:1;transform:none}.hero-foot{opacity:1}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home" aria-label="Eyoatam Mulugeta, home">Eyoatam Mulugeta</a>
+<button class="menu" id="mb" aria-expanded="false" aria-controls="nl">Menu</button>
+<ul id="nl">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="nm"><img class="me" src="images/eyoatam.jpg" width="640" height="640" alt="Portrait of Eyoatam Mulugeta Mekonnen" fetchpriority="high"><p class="intro">Independent Developer / Ethiopia</p>
+<h1 aria-label="Eyoatam Mulugeta Mekonnen"><span><i>Eyoatam</i></span><span><i>Mulugeta</i></span><span><i>Mekonnen</i></span></h1></div>
+<div class="hero-foot">
+<p class="lead">Frontend &amp; web developer building careful, readable websites.</p>
+<div><p class="d">I build thoughtful websites and useful digital experiences, with close attention to structure, typography and how things feel to use.</p>
+<div class="btns"><a class="btn p" href="#work">My Works</a><a class="btn g" href="#contact">Contact Me</a></div>
+</div>
+</div></div></section>
+
+<section class="about" id="about"><div class="wrap">
+<div class="head r"><small>About</small><h2>A student of the craft.</h2></div>
+<div class="about body">
+<p class="big r">I’m a Computer Science student and developer who likes making things that are useful, accessible and well designed.</p>
+<div class="cols r">
+<p>I focus on the front end: the part people actually see and touch. I care about layouts that hold up on any screen, interfaces that are easy to understand, and code that is simple enough to maintain.</p>
+<ul aria-label="Focus areas"><li>Frontend development</li><li>Responsive web design</li><li>Modern web applications</li><li>User experience</li><li>Continuous learning</li></ul>
+</div></div></div></section>
+
+<section id="work"><div class="wrap">
+<div class="head r"><small>Selected work</small><h2>Projects, built and in progress.</h2></div>
+
+<article class="proj r">
+<a class="vis v1" href="https://mkc-website-puce.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Mizan Sululta Meserete Kristos Church website"><img src="images/church-dark.jpg" width="1100" height="581" alt="Home page of the Mizan Sululta Meserete Kristos Church website, dark theme" loading="lazy"></a>
+<div class="info"><h3>Mizan Sululta Meserete Kristos Church Website</h3>
+<p>A website designed to make church information, ministry activities, sermon schedules, gallery content and contact information accessible.</p>
+<dl class="meta"><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd><dt>Includes</dt><dd>Sermons, ministries, gallery, contact</dd></dl>
+<a class="lnk" href="https://mkc-website-puce.vercel.app/" target="_blank" rel="noopener">Visit the website</a></div></article>
+
+<article class="proj r">
+<div class="vis v2"><img src="images/church-light.jpg" width="1100" height="578" alt="Home page of the Mizan Sululta Meserete Kristos Church website, light theme" loading="lazy"></div>
+<div class="info"><h3>Personal Project — Coming Soon</h3>
+<p>A personal application currently in development. Details will be added when it is ready to share.</p>
+<span class="soon">Not yet released</span></div></article>
+
+<article class="proj r">
+<div class="vis v3"><img src="images/photo-studio.jpg" width="1100" height="540" alt="Photo Studio app home screen with Camera, Import and New project actions" loading="lazy"></div>
+<div class="info"><h3>Photo Studio App</h3>
+<p>A personal photo application with a home screen for the camera, importing photos and starting new projects, plus a library, editor and workspace.</p>
+<span class="soon">Not yet released</span></div></article>
+</div></section>
+
+<section class="skills" id="skills"><div class="wrap">
+<div class="head r"><small>Skills</small><h2>Tools I work with.</h2></div>
+<dl class="r">
+<div class="row"><dt>HTML5</dt><dd>Semantic, accessible structure that works for every reader and every device.</dd><dd class="k">Foundation</dd></div>
+<div class="row"><dt>CSS3</dt><dd>Responsive layout, typography and restrained motion, written by hand.</dd><dd class="k">Foundation</dd></div>
+<div class="row"><dt>JavaScript</dt><dd>Interactions and logic that stay small, readable and fast.</dd><dd class="k">Language</dd></div>
+<div class="row"><dt>React</dt><dd>Component-based interfaces for larger, more dynamic web applications.</dd><dd class="k">Framework</dd></div>
+<div class="row"><dt>Node.js</dt><dd>Server-side JavaScript for tooling and application back ends.</dd><dd class="k">Runtime</dd></div>
+<div class="row"><dt>Supabase</dt><dd>Database, authentication and storage for full-stack projects.</dd><dd class="k">Back end</dd></div>
+</dl></div></section>
+
+<section id="approach"><div class="wrap">
+<div class="head r"><small>Approach</small><h2>How I work.</h2></div>
+<ol class="steps">
+<li class="r"><span class="n">01</span><h3>Understand the problem</h3><p>Who it is for, and what they need to get done.</p></li>
+<li class="r"><span class="n">02</span><h3>Plan the experience</h3><p>Structure, content and flow before any visual detail.</p></li>
+<li class="r"><span class="n">03</span><h3>Design and build</h3><p>Clean, responsive code with intentional design choices.</p></li>
+<li class="r"><span class="n">04</span><h3>Test and improve</h3><p>Real devices, real use, and honest refinement.</p></li>
+</ol></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2 class="r">Have a project in mind?</h2>
+<p class="sub r">I’m open to freelance opportunities, collaborations, and interesting ideas.</p>
+<a class="mail r" href="mailto:eyoatam0@gmail.com">eyoatam0@gmail.com</a>
+<div class="socs r">
+<a class="ib" href="tel:+251952037064"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Phone</a>
+<a class="ib" href="https://wa.me/251952037064" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>WhatsApp</a>
+<a class="ib" href="#contact" data-placeholder="linkedin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+<a class="ib" href="#contact" data-placeholder="github"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Eyoatam Mulugeta Mekonnen</span><span>Ethiopia</span><a href="#home" id="top">Back to top</a></div></footer>
+<script>
+document.documentElement.classList.add('js');
+document.getElementById('yr').textContent=new Date().getFullYear();
+var nav=document.querySelector('nav'),hd=document.getElementById('hd'),mb=document.getElementById('mb'),nl=document.getElementById('nl');
+function sc(){hd.classList.toggle('s',scrollY>24)}addEventListener('scroll',sc,{passive:true});sc();
+function tg(o){nl.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'}document.addEventListener('click',function(e){if(!nav.contains(e.target))tg(false)});
+mb.onclick=function(){tg(!nl.classList.contains('open'))};
+nl.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){tg(false)})});
+addEventListener('keydown',function(e){if(e.key==='Escape')tg(false)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.r').forEach(function(el){io.observe(el)});
+var links=[].slice.call(nl.querySelectorAll('a')),ind=document.createElement('span'),ids=['home','about','work','skills','contact'],secs=ids.map(function(i){return document.getElementById(i)});ind.className='ind';ind.setAttribute('aria-hidden','true');nl.insertBefore(ind,nl.firstChild);
+function mv(){var a=nl.querySelector('[aria-current]');if(!a)return;ind.style.width=a.offsetWidth+'px';ind.style.height=a.offsetHeight+'px';ind.style.transform='translate('+a.offsetLeft+'px,'+a.offsetTop+'px)'}
+function act(){var y=scrollY+innerHeight*.35,cur='home';secs.forEach(function(s,i){if(s.offsetTop<=y)cur=ids[i]});if(scrollY<40)cur='home';if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur='contact';links.forEach(function(a){if(a.getAttribute('href')==='#'+cur)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});mv()}
+act();addEventListener('scroll',act,{passive:true});addEventListener('resize',act);if(document.fonts)document.fonts.ready.then(act);
+</script>
+</body>
+</html>
